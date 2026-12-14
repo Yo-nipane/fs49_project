@@ -170,7 +170,7 @@
       }  
       .d22{
             display: flex;
-            width: 365px;
+            width: 95%;
             margin-left: 5px;
             flex-direction: row;
             justify-content: space-between;
@@ -566,7 +566,7 @@
        border-top: none;
      }
     .c3{
-      width:365px;
+      width:95%;
       height: 480px;
       padding: 10px;
       margin-left: 5px;
@@ -588,7 +588,7 @@
       font-size: smaller;
     }
     .c5{
-      width: 365px;
+      width: 95%;
       height: 500px;
       margin-left: 5px;
       background-image: url(asset/loc.png);
